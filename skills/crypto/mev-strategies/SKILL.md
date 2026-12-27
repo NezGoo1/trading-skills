@@ -1,3 +1,8 @@
+---
+name: mev-strategies
+description: "MEV Strategies. Use when analyzing Maximal Extractable Value (MEV) opportunities or risks in DeFi transactions; understanding frontrunning, sandwich attacks, and DEX arbitrage mechanics."
+---
+
 # MEV Strategies
 
 ## When to Activate

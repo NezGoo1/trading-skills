@@ -1,3 +1,8 @@
+---
+name: research-notebooks
+description: "Research Notebook Best Practices. Use when setting up Jupyter/research notebook workflows for quantitative research; ensuring reproducibility in strategy research and backtesting."
+---
+
 # Research Notebook Best Practices
 
 ## When to Activate

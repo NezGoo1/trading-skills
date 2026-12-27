@@ -1,8 +1,9 @@
-# Relative Value Strategies
-
+---
 name: relative-value
-description: Relative value strategies — cross-asset, capital structure, convertible arb.
-origin: ECT
+description: "Relative value strategies — cross-asset, capital structure, convertible arb."
+---
+
+# Relative Value Strategies
 
 ## When to Activate
 

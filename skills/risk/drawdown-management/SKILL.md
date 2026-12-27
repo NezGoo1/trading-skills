@@ -1,3 +1,8 @@
+---
+name: drawdown-management
+description: "Max drawdown, recovery analysis, conditional drawdown at risk, stop-loss design, de-leveraging rules, and drawdown-based position sizing. Use when analyzing drawdown characteristics of a strategy or portfolio; designing stop-loss or de-leveraging rules."
+---
+
 # Drawdown Analysis and Management
 
 > Max drawdown, recovery analysis, conditional drawdown at risk, stop-loss design, de-leveraging rules, and drawdown-based position sizing.

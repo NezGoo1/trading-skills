@@ -1,8 +1,9 @@
-# Financial Data Vendors
-
+---
 name: data-vendors
-description: Financial data vendors — Bloomberg, Refinitiv, Polygon, Alpha Vantage.
-origin: ECT
+description: "Financial data vendors — Bloomberg, Refinitiv, Polygon, Alpha Vantage."
+---
+
+# Financial Data Vendors
 
 ## When to Activate
 

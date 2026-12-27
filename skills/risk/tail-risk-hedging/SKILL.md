@@ -1,3 +1,8 @@
+---
+name: tail-risk-hedging
+description: "Put spreads, VIX calls, tail risk parity, cost-effective crash protection, and systematic tail hedging programs. Use when the user wants to protect a portfolio against extreme market declines; evaluating cost-effective hedging instruments for left-tail events."
+---
+
 # Tail Risk Hedging Strategies
 
 > Put spreads, VIX calls, tail risk parity, cost-effective crash protection, and systematic tail hedging programs.

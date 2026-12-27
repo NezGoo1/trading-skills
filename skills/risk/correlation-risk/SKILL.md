@@ -1,3 +1,8 @@
+---
+name: correlation-risk
+description: "Regime-dependent correlation, diversification failure, dynamic correlation models, and correlation trading strategies. Use when the user analyzes portfolio diversification and correlation assumptions; correlation breakdown during market stress events."
+---
+
 # Correlation Risk Analysis
 
 > Regime-dependent correlation, diversification failure, dynamic correlation models, and correlation trading strategies.

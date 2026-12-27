@@ -1,3 +1,8 @@
+---
+name: tokenomics
+description: "Tokenomics Analysis. Use when evaluating a token's supply dynamics, emission schedule, and value accrual mechanisms; assessing vesting unlock schedules and their potential market impact."
+---
+
 # Tokenomics Analysis
 
 ## When to Activate

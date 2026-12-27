@@ -1,3 +1,8 @@
+---
+name: interest-rate-derivatives
+description: "Interest Rate Derivatives: Swaps, swaptions, caps/floors, curve construction, OIS discounting, and multi-curve framework. Use when pricing interest rate swaps or computing swap rates; constructing yield curves from market instruments (bootstrapping)."
+---
+
 # Interest Rate Derivatives
 
 > Swaps, swaptions, caps/floors, curve construction, OIS discounting, and multi-curve framework.

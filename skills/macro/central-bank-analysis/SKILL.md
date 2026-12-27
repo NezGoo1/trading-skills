@@ -1,3 +1,8 @@
+---
+name: central-bank-analysis
+description: "Central Bank Analysis. Use when parsing central bank communications (statements, minutes, press conferences, speeches); analyzing dot plots, SEP projections, and forward guidance."
+---
+
 # Central Bank Analysis
 
 ## When to Activate

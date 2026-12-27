@@ -1,3 +1,8 @@
+---
+name: binomial-trees
+description: "Binomial Option Pricing: CRR model, multi-step trees, American options, early exercise boundary, calibration, and convergence to BSM. Use when pricing American options where closed-form solutions do not exist; teaching or explaining option pricing intuition through discrete models."
+---
+
 # Binomial Option Pricing
 
 > CRR model, multi-step trees, American options, early exercise boundary, calibration, and convergence to BSM.

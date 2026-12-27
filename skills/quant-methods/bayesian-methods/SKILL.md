@@ -1,7 +1,9 @@
-# Bayesian Methods
-
+---
 name: bayesian-methods
-description: Bayesian inference for trading — prior selection, posterior updating, Bayesian portfolio optimization. Use for probabilistic trading analysis.
+description: "Bayesian inference for trading — prior selection, posterior updating, Bayesian portfolio optimization. Use for probabilistic trading analysis."
+---
+
+# Bayesian Methods
 
 ## When to Activate
 

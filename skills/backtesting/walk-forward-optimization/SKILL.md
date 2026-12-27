@@ -1,3 +1,8 @@
+---
+name: walk-forward-optimization
+description: "Walk-Forward Optimization. Use when validating trading strategy parameters using robust out-of-sample testing; designing in-sample/out-of-sample split methodologies for backtests."
+---
+
 # Walk-Forward Optimization
 
 ## When to Activate

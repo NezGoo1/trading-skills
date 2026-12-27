@@ -8,7 +8,7 @@
 
 const fs = require("fs");
 
-const input = JSON.parse(fs.readFileSync("/dev/stdin", "utf8"));
+const input = JSON.parse(fs.readFileSync(0, "utf8"));
 const filePath = input.tool_input?.file_path || input.tool_input?.path || "";
 const content = input.tool_input?.content || input.tool_input?.new_string || "";
 

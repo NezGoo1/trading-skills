@@ -1,7 +1,9 @@
-# Deep Learning for Trading
-
+---
 name: deep-learning-trading
-description: Deep learning for trading — LSTM, transformers, sequence models for price prediction. Use when applying neural networks to financial data.
+description: "Deep learning for trading — LSTM, transformers, sequence models for price prediction. Use when applying neural networks to financial data."
+---
+
+# Deep Learning for Trading
 
 ## When to Activate
 

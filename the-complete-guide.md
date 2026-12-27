@@ -1,5 +1,7 @@
 # Everything Claude Trading -- The Complete Guide
 
+> Note for this copy: some command and agent names in this guide do not exist in the pack. The README lists the real ones. Commands are run as `/trading-skills:<command>`.
+
 > From zero to production quant system. This guide covers foundations, advanced patterns, team setups, and every command at your disposal.
 
 ---
@@ -374,7 +376,8 @@ You do everything yourself -- research, trading, risk, ops.
 
 ```bash
 # Install the plugin
-claude install-skill github:brainbytes-dev/everything-claude-trading
+claude plugin marketplace add NezGoo1/trading-skills
+claude plugin install trading-skills@trading-skills
 
 # Daily workflow
 claude /macro-outlook "today's market drivers"

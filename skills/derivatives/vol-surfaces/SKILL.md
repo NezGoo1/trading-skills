@@ -1,3 +1,8 @@
+---
+name: vol-surfaces
+description: "Volatility Surface Construction and Analysis: Implied vol surface, smile/skew, SVI parameterization, SABR model, sticky strike vs sticky delta, surface dynamics, and arbitrage constraints. Use when constructing or calibrating an implied volatility surface; analyzing volatility smile, skew, or term structure patterns."
+---
+
 # Volatility Surface Construction and Analysis
 
 > Implied vol surface, smile/skew, SVI parameterization, SABR model, sticky strike vs sticky delta, surface dynamics, and arbitrage constraints.

@@ -1,7 +1,9 @@
-# Alpha Research
-
+---
 name: alpha-research
-description: Alpha signal discovery, testing, and evaluation. Use when researching new trading signals.
+description: "Alpha signal discovery, testing, and evaluation. Use when researching new trading signals."
+---
+
+# Alpha Research
 
 ## When to Activate
 

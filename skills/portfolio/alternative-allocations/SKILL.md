@@ -1,3 +1,8 @@
+---
+name: alternative-allocations
+description: "Alternative investment allocation — PE, VC, hedge funds, real assets in portfolio context. Use when the user is allocating to private equity, venture capital, hedge funds, or real assets; modeling illiquidity premiums and J-curve effects."
+---
+
 # Alternative Allocations
 
 > Alternative investment allocation — PE, VC, hedge funds, real assets in portfolio context.

@@ -1,3 +1,8 @@
+---
+name: geopolitical-risk
+description: "Geopolitical Risk for Trading. Use when assessing the market impact of geopolitical events (conflicts, sanctions, elections); building scenario analysis frameworks for geopolitical uncertainty."
+---
+
 # Geopolitical Risk for Trading
 
 ## When to Activate

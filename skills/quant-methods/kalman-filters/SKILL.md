@@ -1,7 +1,9 @@
-# Kalman Filters
-
+---
 name: kalman-filters
-description: Kalman filter applications in finance — dynamic beta estimation, pairs trading, state-space models. Use for dynamic parameter estimation.
+description: "Kalman filter applications in finance — dynamic beta estimation, pairs trading, state-space models. Use for dynamic parameter estimation."
+---
+
+# Kalman Filters
 
 ## When to Activate
 

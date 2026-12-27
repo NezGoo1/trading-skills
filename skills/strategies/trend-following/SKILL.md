@@ -1,7 +1,9 @@
-# Trend Following
-
+---
 name: trend-following
-description: Trend-following strategies — CTA-style, moving averages, breakout systems, Turtle Trading. Use when designing trend-based systems.
+description: "Trend-following strategies — CTA-style, moving averages, breakout systems, Turtle Trading. Use when designing trend-based systems."
+---
+
+# Trend Following
 
 ## When to Activate
 

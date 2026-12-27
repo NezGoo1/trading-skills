@@ -1,8 +1,9 @@
-# Live Trading Monitoring
-
+---
 name: live-trading-monitoring
-description: Live trading monitoring — drift detection, performance tracking, kill switches.
-origin: ECT
+description: "Live trading monitoring — drift detection, performance tracking, kill switches."
+---
+
+# Live Trading Monitoring
 
 ## When to Activate
 

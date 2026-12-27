@@ -1,3 +1,8 @@
+---
+name: markowitz-optimization
+description: "Markowitz Optimization: Mean-variance optimization and efficient frontier construction for portfolio allocation. Use when the user needs to construct an optimal portfolio from a universe of assets; building efficient frontiers or finding minimum-variance portfolios."
+---
+
 # Markowitz Optimization
 
 > Mean-variance optimization and efficient frontier construction for portfolio allocation.

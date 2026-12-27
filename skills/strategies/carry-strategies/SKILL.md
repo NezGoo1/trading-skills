@@ -1,8 +1,9 @@
-# Carry Strategies
-
+---
 name: carry-strategies
-description: Carry strategies across asset classes — FX carry, yield curve carry, commodity roll.
-origin: ECT
+description: "Carry strategies across asset classes — FX carry, yield curve carry, commodity roll."
+---
+
+# Carry Strategies
 
 ## When to Activate
 

@@ -1,3 +1,8 @@
+---
+name: benchmark-tracking
+description: "Benchmark Tracking: Index tracking and replication strategies — full replication, sampling, and optimization. Use when the user is building an index-tracking portfolio or ETF; minimizing tracking error against a benchmark with fewer securities."
+---
+
 # Benchmark Tracking
 
 > Index tracking and replication strategies — full replication, sampling, and optimization.

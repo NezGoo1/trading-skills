@@ -1,3 +1,8 @@
+---
+name: var-models
+description: "Value at Risk Models: Parametric, historical simulation, and Monte Carlo VaR. Confidence levels, holding periods, backtesting, regulatory requirements, and known limitations. Use when the user asks about VaR calculation for a portfolio or single position; risk reporting requires VaR numbers at specific confidence levels."
+---
+
 # Value at Risk Models
 
 > Parametric, historical simulation, and Monte Carlo VaR. Confidence levels, holding periods, backtesting, regulatory requirements, and known limitations.

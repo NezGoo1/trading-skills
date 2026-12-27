@@ -1,8 +1,9 @@
-# Credit Derivatives
-
+---
 name: credit-derivatives
-description: Credit derivatives — CDS, CDO, credit indices, default correlation.
-origin: ECT
+description: "Credit derivatives — CDS, CDO, credit indices, default correlation."
+---
+
+# Credit Derivatives
 
 ## When to Activate
 

@@ -1,7 +1,9 @@
-# Pairs Trading
-
+---
 name: pairs-trading
-description: Pairs trading methodology — cointegration, distance, copula methods. Use when designing market-neutral pairs strategies.
+description: "Pairs trading methodology — cointegration, distance, copula methods. Use when designing market-neutral pairs strategies."
+---
+
+# Pairs Trading
 
 ## When to Activate
 

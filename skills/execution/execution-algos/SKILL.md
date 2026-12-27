@@ -1,3 +1,8 @@
+---
+name: execution-algos
+description: "Execution algorithms — TWAP, VWAP, IS, POV, Iceberg for optimal trade execution. Use when the user needs to execute large orders with minimal market impact; choosing between execution algorithm types (benchmark, scheduled, opportunistic)."
+---
+
 # Execution Algorithms
 
 > Execution algorithms — TWAP, VWAP, IS, POV, Iceberg for optimal trade execution.

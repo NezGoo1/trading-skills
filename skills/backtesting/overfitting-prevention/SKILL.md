@@ -1,3 +1,8 @@
+---
+name: overfitting-prevention
+description: "Overfitting Prevention. Use when evaluating whether a backtest result reflects genuine alpha or data mining artifacts; applying statistical tests to adjust for multiple hypothesis testing."
+---
+
 # Overfitting Prevention
 
 ## When to Activate

@@ -1,3 +1,8 @@
+---
+name: exotic-options
+description: "Exotic Options: Barriers, Asians, lookbacks, digitals, cliquets, autocallables, and quanto options. Pricing, hedging, and risk management. Use when pricing or hedging barrier options (knock-in, knock-out); pricing Asian options (arithmetic or geometric average)."
+---
+
 # Exotic Options
 
 > Barriers, Asians, lookbacks, digitals, cliquets, autocallables, and quanto options. Pricing, hedging, and risk management.

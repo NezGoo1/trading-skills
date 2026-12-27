@@ -1,8 +1,9 @@
-# Derivatives Hedging Strategies
-
+---
 name: hedging-strategies
-description: Derivatives hedging — delta-neutral, gamma scalping, vega hedging.
-origin: ECT
+description: "Derivatives hedging — delta-neutral, gamma scalping, vega hedging."
+---
+
+# Derivatives Hedging Strategies
 
 ## When to Activate
 

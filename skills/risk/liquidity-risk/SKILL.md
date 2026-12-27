@@ -1,3 +1,8 @@
+---
+name: liquidity-risk
+description: "Bid-ask spreads, market impact, Amihud illiquidity, liquidity-adjusted VaR, and the illiquidity premium. Use when evaluating the liquidity profile of a portfolio or individual positions; estimating market impact costs for large trades."
+---
+
 # Liquidity Risk Assessment
 
 > Bid-ask spreads, market impact, Amihud illiquidity, liquidity-adjusted VaR, and the illiquidity premium.

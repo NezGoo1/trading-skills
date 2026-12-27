@@ -1,3 +1,8 @@
+---
+name: tick-data-processing
+description: "Tick data processing — cleaning, aggregation, bar construction from raw market data. Use when the user is working with raw tick-level trade and quote data; cleaning tick data (outliers, splits, corporate actions, bad prints)."
+---
+
 # Tick Data Processing
 
 > Tick data processing — cleaning, aggregation, bar construction from raw market data.

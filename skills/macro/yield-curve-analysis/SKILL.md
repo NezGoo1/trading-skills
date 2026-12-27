@@ -1,3 +1,8 @@
+---
+name: yield-curve-analysis
+description: "Yield Curve Analysis. Use when analyzing term structure of interest rates for trading signals or macro assessment; designing curve trades (steepeners, flatteners, butterflies)."
+---
+
 # Yield Curve Analysis
 
 ## When to Activate

@@ -1,3 +1,8 @@
+---
+name: performance-metrics
+description: "Trading Performance Metrics: Sharpe, Sortino, Calmar, Information Ratio, and comprehensive performance measurement. Use when the user needs to evaluate or compare trading strategy performance; computing risk-adjusted return metrics (Sharpe, Sortino, Calmar, IR)."
+---
+
 # Trading Performance Metrics
 
 > Sharpe, Sortino, Calmar, Information Ratio, and comprehensive performance measurement.

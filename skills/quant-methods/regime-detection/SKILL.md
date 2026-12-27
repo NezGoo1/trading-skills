@@ -1,7 +1,9 @@
-# Regime Detection
-
+---
 name: regime-detection
-description: Market regime detection using HMM, Markov switching, and structural break methods. Use when identifying market environments.
+description: "Market regime detection using HMM, Markov switching, and structural break methods. Use when identifying market environments."
+---
+
+# Regime Detection
 
 ## When to Activate
 

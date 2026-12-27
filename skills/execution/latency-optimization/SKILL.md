@@ -1,3 +1,8 @@
+---
+name: latency-optimization
+description: "Low-latency trading infrastructure — co-location, FPGA, kernel bypass, network optimization. Use when the user is building or evaluating low-latency trading systems; optimizing tick-to-trade latency for market making or arbitrage."
+---
+
 # Latency Optimization
 
 > Low-latency trading infrastructure — co-location, FPGA, kernel bypass, network optimization.

@@ -1,7 +1,9 @@
-# Market Making
-
+---
 name: market-making
-description: Market making strategies — bid-ask management, inventory risk, Avellaneda-Stoikov framework. Use for market-making strategy design.
+description: "Market making strategies — bid-ask management, inventory risk, Avellaneda-Stoikov framework. Use for market-making strategy design."
+---
+
+# Market Making
 
 ## When to Activate
 

@@ -1,8 +1,9 @@
-# Sentiment Analysis for Trading
-
+---
 name: sentiment-analysis
-description: Sentiment analysis for trading — news NLP, social media, earnings calls.
-origin: ECT
+description: "Sentiment analysis for trading — news NLP, social media, earnings calls."
+---
+
+# Sentiment Analysis for Trading
 
 ## When to Activate
 

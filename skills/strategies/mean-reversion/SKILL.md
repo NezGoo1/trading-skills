@@ -1,7 +1,9 @@
-# Mean Reversion
-
+---
 name: mean-reversion
-description: Mean reversion strategies — Bollinger, Z-score, Ornstein-Uhlenbeck, and statistical approaches. Use when designing mean-reversion systems.
+description: "Mean reversion strategies — Bollinger, Z-score, Ornstein-Uhlenbeck, and statistical approaches. Use when designing mean-reversion systems."
+---
+
+# Mean Reversion
 
 ## When to Activate
 

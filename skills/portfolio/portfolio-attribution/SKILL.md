@@ -1,3 +1,8 @@
+---
+name: portfolio-attribution
+description: "Decomposing portfolio returns into allocation, selection, and factor contributions. Use when the user needs to explain why a portfolio outperformed or underperformed its benchmark; implementing Brinson-Fachler attribution for equity portfolios."
+---
+
 # Portfolio Performance Attribution
 
 > Decomposing portfolio returns into allocation, selection, and factor contributions.

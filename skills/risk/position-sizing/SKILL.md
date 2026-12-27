@@ -1,3 +1,8 @@
+---
+name: position-sizing
+description: "Kelly criterion, optimal-f, fixed fractional, volatility targeting, risk parity position sizing, and practical implementation. Use when designing position sizing rules for a trading strategy; applying Kelly criterion or fractional Kelly to determine bet size."
+---
+
 # Position Sizing Methodologies
 
 > Kelly criterion, optimal-f, fixed fractional, volatility targeting, risk parity position sizing, and practical implementation.

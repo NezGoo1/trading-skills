@@ -1,3 +1,8 @@
+---
+name: black-scholes
+description: "Black-Scholes-Merton Model and Extensions: BSM derivation intuition, formula, put-call parity, Greeks, limitations, and extensions for dividends, American options, and implied volatility. Use when pricing European options or computing implied volatility; deriving or interpreting BSM Greeks for hedging."
+---
+
 # Black-Scholes-Merton Model and Extensions
 
 > BSM derivation intuition, formula, put-call parity, Greeks, limitations, and extensions for dividends, American options, and implied volatility.

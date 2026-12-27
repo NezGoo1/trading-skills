@@ -1,3 +1,8 @@
+---
+name: economic-indicators
+description: "Economic Indicators for Trading. Use when interpreting economic data releases and their market implications; building nowcasting models or tracking economic momentum."
+---
+
 # Economic Indicators for Trading
 
 ## When to Activate

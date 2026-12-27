@@ -1,8 +1,9 @@
-# Volatility Trading
-
+---
 name: vol-trading
-description: Volatility trading — straddles, variance swaps, dispersion, VIX.
-origin: ECT
+description: "Volatility trading — straddles, variance swaps, dispersion, VIX."
+---
+
+# Volatility Trading
 
 ## When to Activate
 

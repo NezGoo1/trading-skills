@@ -1,3 +1,8 @@
+---
+name: market-microstructure-theory
+description: "Market microstructure theory — limit order books, price discovery, bid-ask spread economics. Use when the user needs to understand how prices form in electronic markets; analyzing bid-ask spread components (adverse selection, inventory, order processing)."
+---
+
 # Market Microstructure Theory
 
 > Market microstructure theory — limit order books, price discovery, bid-ask spread economics.

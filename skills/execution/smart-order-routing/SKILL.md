@@ -1,3 +1,8 @@
+---
+name: smart-order-routing
+description: "Smart order routing — dark pools, lit markets, internalization, and best execution. Use when the user needs to route orders across multiple venues for best execution; evaluating dark pool strategies and hidden liquidity."
+---
+
 # Smart Order Routing
 
 > Smart order routing — dark pools, lit markets, internalization, and best execution.

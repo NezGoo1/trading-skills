@@ -1,8 +1,9 @@
-# Structured Products
-
+---
 name: structured-products
-description: Structured products — autocallables, reverse convertibles, capital protected.
-origin: ECT
+description: "Structured products — autocallables, reverse convertibles, capital protected."
+---
+
+# Structured Products
 
 ## When to Activate
 

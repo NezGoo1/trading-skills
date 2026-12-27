@@ -1,8 +1,9 @@
-# Multi-Asset Systematic Strategies
-
+---
 name: multi-asset-strategies
-description: Multi-asset systematic strategies — risk premia, CTA, global macro systematic.
-origin: ECT
+description: "Multi-asset systematic strategies — risk premia, CTA, global macro systematic."
+---
+
+# Multi-Asset Systematic Strategies
 
 ## When to Activate
 

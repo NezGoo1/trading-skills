@@ -1,3 +1,8 @@
+---
+name: greeks-management
+description: "Options Greeks Management: Delta, gamma, vega, theta hedging and higher-order Greeks. Portfolio-level risk management, dynamic hedging, and rebalancing strategies. Use when the user manages an options portfolio and needs to hedge or analyze risk; delta-neutral portfolio construction or adjustment."
+---
+
 # Options Greeks Management
 
 > Delta, gamma, vega, theta hedging and higher-order Greeks. Portfolio-level risk management, dynamic hedging, and rebalancing strategies.

@@ -1,3 +1,8 @@
+---
+name: factor-investing
+description: "Factor investing and smart beta strategies — systematic exposure to return drivers. Use when the user is building factor-based portfolios (value, momentum, quality, low-vol, size); designing smart beta strategies or evaluating factor ETFs."
+---
+
 # Factor Investing
 
 > Factor investing and smart beta strategies — systematic exposure to return drivers.

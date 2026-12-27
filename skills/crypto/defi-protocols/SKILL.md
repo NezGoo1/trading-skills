@@ -1,3 +1,8 @@
+---
+name: defi-protocols
+description: "DeFi Protocol Analysis. Use when analyzing DeFi protocol mechanics for trading or yield opportunities; evaluating AMM designs (Uniswap v3, Curve), lending protocols (Aave, Compound), or staking systems."
+---
+
 # DeFi Protocol Analysis
 
 ## When to Activate

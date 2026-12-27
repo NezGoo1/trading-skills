@@ -1,7 +1,9 @@
-# Statistical Arbitrage
-
+---
 name: stat-arb
-description: Statistical arbitrage — PCA-based, factor-neutral, sector-neutral portfolio construction. Use for stat-arb strategy development.
+description: "Statistical arbitrage — PCA-based, factor-neutral, sector-neutral portfolio construction. Use for stat-arb strategy development."
+---
+
+# Statistical Arbitrage
 
 ## When to Activate
 

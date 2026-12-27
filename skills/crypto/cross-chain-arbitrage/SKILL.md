@@ -1,3 +1,8 @@
+---
+name: cross-chain-arbitrage
+description: "Cross-Chain and CEX-DEX Arbitrage. Use when identifying and evaluating arbitrage opportunities between centralized and decentralized exchanges; analyzing cross-chain price discrepancies and bridge-based arbitrage."
+---
+
 # Cross-Chain and CEX-DEX Arbitrage
 
 ## When to Activate

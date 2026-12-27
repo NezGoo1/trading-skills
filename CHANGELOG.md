@@ -4,6 +4,21 @@ All notable changes to Everything Claude Trading will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.1] - 2026-12-27
+
+Repaired copy, published as `trading-skills`. Trading content is unchanged.
+
+### Fixed
+- `marketplace.json` now has the required name, owner and plugin source
+- Renamed the plugin, because Claude Code flags names that read as Anthropic's own
+- `plugin.json` now lists the ten skill folders, which were nested too deep to be found
+- All 82 skills now have the name and description header that Claude Code uses to pick a skill; 51 had neither, so those descriptions were built from each skill's own text
+- Hook scripts read standard input in a way that also works on Windows, and their paths are quoted
+- README now has working install commands and the real command, agent and skill names
+
+### Removed
+- `package.json` scripts that pointed to files that do not exist
+
 ## [1.0.0] - 2026-03-15
 
 ### Added

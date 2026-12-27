@@ -1,7 +1,9 @@
-# Signal Processing
-
+---
 name: signal-processing
-description: Signal processing for financial data — wavelets, Fourier analysis, noise filtering. Use when extracting signals from noisy financial data.
+description: "Signal processing for financial data — wavelets, Fourier analysis, noise filtering. Use when extracting signals from noisy financial data."
+---
+
+# Signal Processing
 
 ## When to Activate
 

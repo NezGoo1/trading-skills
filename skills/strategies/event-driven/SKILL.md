@@ -1,8 +1,9 @@
-# Event-Driven Trading
-
+---
 name: event-driven
-description: Event-driven trading — earnings, M&A arb, index rebalancing, spin-offs.
-origin: ECT
+description: "Event-driven trading — earnings, M&A arb, index rebalancing, spin-offs."
+---
+
+# Event-Driven Trading
 
 ## When to Activate
 

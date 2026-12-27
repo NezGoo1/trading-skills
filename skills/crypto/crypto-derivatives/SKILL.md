@@ -1,3 +1,8 @@
+---
+name: crypto-derivatives
+description: "Crypto Derivatives. Use when analyzing perpetual swap mechanics, funding rates, and basis trading opportunities; evaluating crypto futures across venues (CME, Deribit, Binance)."
+---
+
 # Crypto Derivatives
 
 ## When to Activate

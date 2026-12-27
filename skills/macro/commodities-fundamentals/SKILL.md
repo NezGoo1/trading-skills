@@ -1,3 +1,8 @@
+---
+name: commodities-fundamentals
+description: "Commodities Fundamental Analysis. Use when analyzing commodity futures term structure (contango, backwardation) and roll yield; evaluating supply-demand balances for energy, metals, or agricultural commodities."
+---
+
 # Commodities Fundamental Analysis
 
 ## When to Activate

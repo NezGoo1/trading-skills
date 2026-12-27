@@ -1,8 +1,9 @@
-# Financial Data Quality
-
+---
 name: data-quality
-description: Financial data quality — survivorship bias, look-ahead bias, point-in-time.
-origin: ECT
+description: "Financial data quality — survivorship bias, look-ahead bias, point-in-time."
+---
+
+# Financial Data Quality
 
 ## When to Activate
 

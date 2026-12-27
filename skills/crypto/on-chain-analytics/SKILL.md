@@ -1,3 +1,8 @@
+---
+name: on-chain-analytics
+description: "On-Chain Analytics. Use when analyzing blockchain data for trading signals (whale movements, exchange flows, network health); evaluating crypto asset fundamentals using on-chain metrics."
+---
+
 # On-Chain Analytics
 
 ## When to Activate

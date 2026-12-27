@@ -1,3 +1,8 @@
+---
+name: counterparty-risk
+description: "Counterparty Credit Risk: Margin, collateral, CVA/DVA/FVA, central clearing, netting, wrong-way risk, and credit support framework. Use when evaluating counterparty exposure in OTC derivative portfolios; computing CVA, DVA, or FVA for derivative pricing."
+---
+
 # Counterparty Credit Risk
 
 > Margin, collateral, CVA/DVA/FVA, central clearing, netting, wrong-way risk, and credit support framework.

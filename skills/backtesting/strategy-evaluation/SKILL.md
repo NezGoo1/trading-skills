@@ -1,3 +1,8 @@
+---
+name: strategy-evaluation
+description: "Strategy Evaluation Framework. Use when conducting comprehensive evaluation of a trading strategy before deployment; adjusting Sharpe ratios for autocorrelation, non-normality, and multiple testing."
+---
+
 # Strategy Evaluation Framework
 
 ## When to Activate

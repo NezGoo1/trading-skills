@@ -1,3 +1,8 @@
+---
+name: rebalancing-strategies
+description: "Portfolio rebalancing methodologies — when, how, and how much to trade. Use when the user needs to decide how often and by what rules to rebalance a portfolio; comparing calendar vs threshold vs tactical rebalancing."
+---
+
 # Rebalancing Strategies
 
 > Portfolio rebalancing methodologies — when, how, and how much to trade.

@@ -1,3 +1,8 @@
+---
+name: transaction-cost-analysis
+description: "Transaction cost analysis (TCA) — slippage, market impact, benchmarks for measuring execution quality. Use when the user needs to measure and decompose execution costs; evaluating broker or algorithm performance."
+---
+
 # Transaction Cost Analysis
 
 > Transaction cost analysis (TCA) — slippage, market impact, benchmarks for measuring execution quality.

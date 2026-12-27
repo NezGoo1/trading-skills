@@ -1,3 +1,8 @@
+---
+name: expected-shortfall
+description: "Expected Shortfall calculation, advantages over VaR, regulatory adoption under FRTB, extreme value theory, and tail dependence modeling. Use when the user needs a coherent risk measure that captures tail losses beyond VaR; regulatory capital computation under FRTB (Fundamental Review of the Trading Book)."
+---
+
 # Expected Shortfall (CVaR) and Tail Risk Measurement
 
 > Expected Shortfall calculation, advantages over VaR, regulatory adoption under FRTB, extreme value theory, and tail dependence modeling.

@@ -1,3 +1,8 @@
+---
+name: monte-carlo-pricing
+description: "Monte Carlo Methods for Derivatives Pricing: Random number generation, GBM simulation, path-dependent options, variance reduction, Longstaff-Schwartz for Americans, and convergence analysis. Use when pricing path-dependent or exotic derivatives (Asian, barrier, lookback); pricing options on multiple underlyings (basket, rainbow, worst-of)."
+---
+
 # Monte Carlo Methods for Derivatives Pricing
 
 > Random number generation, GBM simulation, path-dependent options, variance reduction, Longstaff-Schwartz for Americans, and convergence analysis.

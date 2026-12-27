@@ -1,3 +1,8 @@
+---
+name: fx-fundamentals
+description: "FX Fundamental Analysis. Use when analyzing currency valuation using fundamental models (PPP, interest rate parity, balance of payments); evaluating central bank policy divergence and its impact on exchange rates."
+---
+
 # FX Fundamental Analysis
 
 ## When to Activate

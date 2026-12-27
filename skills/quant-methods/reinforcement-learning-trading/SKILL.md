@@ -1,7 +1,9 @@
-# Reinforcement Learning for Trading
-
+---
 name: reinforcement-learning-trading
-description: Reinforcement learning for trading — Q-learning, policy gradient, reward shaping for portfolio management. Use when exploring RL-based trading systems.
+description: "Reinforcement learning for trading — Q-learning, policy gradient, reward shaping for portfolio management. Use when exploring RL-based trading systems."
+---
+
+# Reinforcement Learning for Trading
 
 ## When to Activate
 

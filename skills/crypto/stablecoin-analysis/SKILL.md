@@ -1,3 +1,8 @@
+---
+name: stablecoin-analysis
+description: "Stablecoin Analysis. Use when evaluating stablecoin peg mechanisms, reserve compositions, and risk profiles; assessing depeg risk factors and historical depeg events."
+---
+
 # Stablecoin Analysis
 
 ## When to Activate

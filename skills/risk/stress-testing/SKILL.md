@@ -1,3 +1,8 @@
+---
+name: stress-testing
+description: "Historical, hypothetical, and reverse stress testing. Scenario design, regulatory frameworks, crisis replay, and integration with risk management. Use when the user needs to design stress test scenarios for a portfolio or trading desk; regulatory stress testing requirements (CCAR, DFAST, EBA, PRA)."
+---
+
 # Stress Testing Methodologies
 
 > Historical, hypothetical, and reverse stress testing. Scenario design, regulatory frameworks, crisis replay, and integration with risk management.

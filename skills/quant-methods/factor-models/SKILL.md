@@ -1,7 +1,9 @@
-# Factor Models
-
+---
 name: factor-models
-description: Factor model construction and analysis — Fama-French, Carhart, Barra, custom factors. Use when building or analyzing factor-based strategies.
+description: "Factor model construction and analysis — Fama-French, Carhart, Barra, custom factors. Use when building or analyzing factor-based strategies."
+---
+
+# Factor Models
 
 ## When to Activate
 

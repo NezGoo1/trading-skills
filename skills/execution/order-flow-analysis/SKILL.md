@@ -1,3 +1,8 @@
+---
+name: order-flow-analysis
+description: "Order flow analysis — volume profile, footprint charts, delta for short-term price prediction. Use when the user is analyzing intraday order flow for trading signals; building volume profile analysis (POC, value area, single prints)."
+---
+
 # Order Flow Analysis
 
 > Order flow analysis — volume profile, footprint charts, delta for short-term price prediction.

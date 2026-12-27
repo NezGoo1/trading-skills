@@ -1,7 +1,9 @@
-# Momentum Strategies
-
+---
 name: momentum-strategies
-description: Momentum strategy design — time-series, cross-sectional, and dual momentum approaches. Use when building momentum-based systems.
+description: "Momentum strategy design — time-series, cross-sectional, and dual momentum approaches. Use when building momentum-based systems."
+---
+
+# Momentum Strategies
 
 ## When to Activate
 

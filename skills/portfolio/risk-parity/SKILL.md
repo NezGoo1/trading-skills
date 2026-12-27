@@ -1,3 +1,8 @@
+---
+name: risk-parity
+description: "Risk parity and equal risk contribution portfolios — balancing risk, not capital. Use when the user wants a portfolio where each asset contributes equally to total risk; building an All Weather-style portfolio across asset classes."
+---
+
 # Risk Parity
 
 > Risk parity and equal risk contribution portfolios — balancing risk, not capital.

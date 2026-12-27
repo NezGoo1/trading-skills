@@ -1,3 +1,8 @@
+---
+name: black-litterman
+description: "Black-Litterman model for portfolio allocation — combining equilibrium returns with investor views. Use when the user wants to incorporate subjective or model-driven views into portfolio optimization; standard MVO produces extreme or unintuitive weights and the user needs a better starting point."
+---
+
 # Black-Litterman Model
 
 > Black-Litterman model for portfolio allocation — combining equilibrium returns with investor views.

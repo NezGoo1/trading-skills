@@ -1,7 +1,9 @@
-# Time Series Analysis
-
+---
 name: time-series-analysis
-description: Time series analysis for financial data — ARIMA, GARCH, cointegration, stationarity. Use when modeling financial time series.
+description: "Time series analysis for financial data — ARIMA, GARCH, cointegration, stationarity. Use when modeling financial time series."
+---
+
+# Time Series Analysis
 
 ## When to Activate
 

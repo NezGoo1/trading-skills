@@ -1,3 +1,8 @@
+---
+name: monte-carlo-simulation
+description: "Monte Carlo Simulation for Strategy Evaluation. Use when estimating confidence intervals for strategy performance metrics (Sharpe, drawdown, CAGR); assessing ruin probability and worst-case drawdown distributions."
+---
+
 # Monte Carlo Simulation for Strategy Evaluation
 
 ## When to Activate

@@ -1,8 +1,9 @@
-# Feature Engineering for Financial ML
-
+---
 name: feature-engineering
-description: Feature engineering for financial ML — lag features, rolling stats, ranks.
-origin: ECT
+description: "Feature engineering for financial ML — lag features, rolling stats, ranks."
+---
+
+# Feature Engineering for Financial ML
 
 ## When to Activate
 

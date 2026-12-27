@@ -1,8 +1,9 @@
-# Alternative Data
-
+---
 name: alternative-data
-description: Alternative data for trading — satellite, credit card, web traffic, app usage.
-origin: ECT
+description: "Alternative data for trading — satellite, credit card, web traffic, app usage."
+---
+
+# Alternative Data
 
 ## When to Activate
 

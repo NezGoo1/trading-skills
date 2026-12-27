@@ -1,7 +1,9 @@
-# Machine Learning for Finance
-
+---
 name: ml-for-finance
-description: Machine learning for trading — supervised models, feature importance, cross-validation for time series. Use when applying ML to trading problems.
+description: "Machine learning for trading — supervised models, feature importance, cross-validation for time series. Use when applying ML to trading problems."
+---
+
+# Machine Learning for Finance
 
 ## When to Activate
 

@@ -1,3 +1,8 @@
+---
+name: yield-farming
+description: "Yield Farming Analysis. Use when evaluating DeFi yield opportunities across protocols and chains; calculating true APY/APR including impermanent loss and compounding effects."
+---
+
 # Yield Farming Analysis
 
 ## When to Activate

@@ -1,8 +1,9 @@
-# Web Scraping for Financial Data
-
+---
 name: web-scraping-finance
-description: Web scraping for financial data — SEC filings, earnings, macro releases.
-origin: ECT
+description: "Web scraping for financial data — SEC filings, earnings, macro releases."
+---
+
+# Web Scraping for Financial Data
 
 ## When to Activate
 
